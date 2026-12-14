@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 (2026-12-14)
+
+- New `type-and-color/references/reference-library.md`: real title sequences (Saul Bass, Pablo Ferro, Se7en, Fincher), music and lyric videos, hip-hop lettering and desi hip-hop, with the free fonts behind each look, Devanagari pairings and a genre-to-type map.
+- Art direction now requires one named, real anchor reference.
+- The critic adds the "how did they make this?" test and ten human-made finish checks.
+
 ## 1.1.0 (2026-12-14)
 
 - Typography: new `type-and-color/references/typesetting-for-motion.md` (furniture audit, hierarchy, hand typesetting, Devanagari, translations, ad-libs, texture) and rules 11-14.

@@ -46,6 +46,7 @@ Type in motion has two jobs that fight each other: it must move with character, 
 
 ## Reference files
 
+- `references/reference-library.md` — real title sequences, music and lyric videos, desi hip-hop: what they set, why, and the free faces that get the same voice. Pick one reference before setting type.
 - `references/typesetting-for-motion.md` — the furniture audit, hierarchy, hand typesetting, Devanagari, translations, ad-libs, texture. Read it before any lyric, title or caption work.
 - `references/kinetic-type.md` — reveal recipes per engine, stagger patterns, lyric and caption timing, variable fonts.
 - `references/color-script.md` — colour scripting, OKLCH interpolation, palette roles, floods and wipes.

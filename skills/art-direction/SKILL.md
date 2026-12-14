@@ -25,6 +25,8 @@ Collect 4 to 8 references (films, title sequences, ads, animation, photography, 
 
 > *Ref 3, a paper-cut stop-motion ad:* objects arrive on twos (12 fps), slightly off-register; shadows are real and soft; nothing eases perfectly. **Borrow:** stepped timing on secondary elements, the off-register feel. **Don't borrow:** the colour palette, the characters.
 
+**Anchor reference (required).** One of the references must be real, named, top-tier work: a title sequence, a music or lyric video, a studio piece. Use `type-and-color/references/reference-library.md` when the user gives none. Write which decision you take from it (type, layout, timing or texture). A piece with no named lineage reads as generic, because it is the average of everything.
+
 Borrow mechanisms, never layouts, characters, logos or footage. If the user gives reference videos, pull frames (`motion-critic/scripts/contact-sheet.sh`) and cite timestamps.
 
 If image tools are available (Unsplash, Adobe Firefly Boards, Figma), you may build a visual board, but the written mechanism notes are the deliverable.

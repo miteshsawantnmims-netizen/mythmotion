@@ -46,6 +46,8 @@ build → draft render → measure → look → fresh critic → fix the biggest
 
 **Ship bar:** average ≥ 4.0, no category below 3, and **hard gates** all green: flash check passes, no unintended pops, no text collisions, captions pass when there is speech, every claim is true or labelled, the brand's real assets are untouched.
 
+**The "how did they make this?" test.** Show three stills to yourself as a working motion designer would see them on Behance. If the first thought is "AI" or "template", the piece fails regardless of score: name the exact element that triggered it (a label, a uniform stagger, an even grain, a centred stack) and fix that first. The piece passes only if a designer would ask how a detail was done.
+
 Also run the quick slop check in `motion-director` (or, with Pro, the full tells in `human-touch/references/slop-tells.md`); any tell scored 2 caps category 3 or 5 at 2.
 
 ## Critic posture

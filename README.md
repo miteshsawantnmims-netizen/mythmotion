@@ -73,7 +73,7 @@ The free edition is the trailer: it teaches an agent to direct, move things orga
 | Direction workflow (brief, concept, MOTION.md, critique) | ✓ | ✓ full studio loop, one command |
 | Organic motion, type and colour, accessibility, critic rubric | ✓ | ✓ |
 | Render any seek(t) page to MP4, contact sheets, flash and hold checks | ✓ | ✓ plus auto scoring and CRITIQUE.md each round |
-| Anti-AI-slop detailing pass from working editors (`human-touch`) | quick 10-point check | ✓ 35+ tells with fixes in AE, Premiere and code, plus the After Effects text-animator look in code |
+| Anti-AI-slop detailing pass from working editors (`human-touch`) | quick 10-point check | ✓ 45+ tells with fixes in AE, Premiere and code, plus the After Effects text-animator look in code |
 | Editing craft, scene continuity, presets, engine guides (Remotion, HyperFrames, GSAP, Lottie, AE) | | ✓ |
 | **Lyric sync**: listens to the song and times every word | | ✓ |
 | Audio-reactive motion, data motion, 3D and shaders, character animation | | ✓ |

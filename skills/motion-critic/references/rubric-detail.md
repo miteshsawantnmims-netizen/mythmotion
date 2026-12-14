@@ -54,3 +54,22 @@
 ## 10. Accessibility
 - Flash check passes; captions pass; contrast ≥ 4.5:1 on settled text; reduced-motion version exists where it plays interactively.
 - Fix: `motion-accessibility`.
+
+## Human-made finish (checks on categories 3, 5 and 6)
+
+These are the small tells that make a viewer think "a machine made this" even when the design is good. Each one found caps the category shown at 3.
+
+| Check | What gives it away | Category |
+|---|---|---|
+| Same animator everywhere | Every word enters with the same move, stagger and duration | 3 |
+| Same hit every time | The same scale punch on every kick; no scene is ever still | 3 |
+| Cuts all on the grid | Every cut lands exactly on a beat; real editors cut a frame or two early into a hit, or late on a held phrase | 6 |
+| Effect on every cut | RGB split, glow, flash or Echo used more than two moments | 4 |
+| Frozen type | Words land and stop dead; real type on a camera or film breathes (2–3 px drift, about 0.1° rotation) | 3 |
+| Looping texture | The grain or dust visibly repeats (same pattern every N frames) | 5 |
+| No optical margin | Big left-aligned words start visibly right of the margin because of side bearings; obvious pairs unkerned | 5 |
+| Every scene builds from empty | Each section starts blank and assembles; nothing arrives already in place | 6 |
+| Templated end card | Title, hairline, "made with", spaced caps | 5 |
+| Fit-to-width stacks | Words scaled until each line fills the width, so every line is a block | 5 |
+
+With Pro, the fixes and code for each are in `human-touch/references/slop-tells.md` (D15–D24) and `after-effects-craft/references/finishing-pass.md`.
