@@ -63,13 +63,13 @@ Devanagari rules (Google Design, "The New Wave of Indian Type"): heavy weights c
 
 | Genre | Type style | Free starting faces | Timing habit |
 |---|---|---|---|
-| Hip-hop, drill | Bold condensed caps, 1–4 words per hit, or custom brush marks | Anton, Bebas Neue, Archivo ExtraCondensed, Khand | Words land on kicks and snares; hold the punchline longer |
+| Hip-hop, drill | Bold condensed caps, 1–4 words per hit, or custom brush marks | Anton, Tanker (Fontshare), Archivo at wdth 62, Khand, Teko; studio: Druk | Words land on kicks and snares; hold the punchline longer |
 | Boom-bap, lo-fi | Typewriter or worn serif, paper texture | Courier Prime, Special Elite, IBM Plex Serif | Slow, half the beats, hold frames |
-| Pop | Clean sans with one expressive serif accent | Inter Display + Instrument Serif Italic | Phrase-by-phrase, bouncy settle |
-| Indie, acoustic | Handwritten or bookish serif | Fraunces (soft), EB Garamond, Caveat | Long holds, slow drift |
-| Electronic, techno | Wide geometric or monospaced as *style*, strict grid | Unbounded, Syne, Space Mono | On the grid, strobe only on drops |
+| Pop | Clean sans with one expressive serif accent | Switzer or General Sans (Fontshare) + Instrument Serif Italic; studio: PP Neue Montreal + PP Editorial New | Phrase-by-phrase, bouncy settle |
+| Indie, acoustic | Handwritten or bookish serif | Fraunces (soft), EB Garamond, real handwriting | Long holds, slow drift |
+| Electronic, techno | Wide geometric or monospaced as *style*, strict grid | Panchang (Fontshare), Archivo at wdth 125, Ortica (Velvetyne); studio: PP Monument Extended | On the grid, strobe only on drops |
 | Rock, punk | Distressed, xerox, ransom-cut | Archivo Black + photocopy texture | Hard cuts, misregistration |
-| R&B, slow jam | High-contrast serif, italics, soft glow | DM Serif Display, Playfair Display Italic | Slow tracking-in, long dissolves |
+| R&B, slow jam | High-contrast serif, italics, soft glow | Gambarino or Boska (Fontshare), Young Serif, DM Serif Display; studio: Canela | Slow tracking-in, long dissolves |
 | Bollywood, desi pop | Rozha One or painted-sign, saturated two-colour | Rozha One, Yatra One + Mukta | Big beats only, playful overshoot |
 
 Readability floor for lyric videos (makelyricvideo.com genre guide): about 0.3 s per word minimum on screen, body lyric size around 7–8% of frame height on 16:9, glitch or RGB split only on entries with a clean reading frame after, outline or extruded type only if the key line is held flat and readable.
@@ -78,7 +78,8 @@ Readability floor for lyric videos (makelyricvideo.com genre guide): about 0.3 s
 
 1. Pick one row as the reference. Write it into MOTION.md: "Reference: Se7en titles, taking the scratched hand-lettering and misregistration, not the palette."
 2. Pick faces from the free column. Two families maximum, plus one script for a second language.
-3. Steal one *timing habit* from the same row.
-4. In the critic pass, compare a still of yours next to a description of the reference: would a designer recognise the lineage without seeing a copy?
+3. Check the faces against the "reads as default" list in `fonts-pros-use.md`.
+4. Steal one *timing habit* from the same row.
+5. In the critic pass, compare a still of yours next to a description of the reference: would a designer recognise the lineage without seeing a copy?
 
 Further reading: artofthetitle.com, fontsinuse.com (search "music video" and "title sequence"), motionographer.com, Vimeo Staff Picks (motion), Behance "kinetic typography" and "lyric video", Google Design "The New Wave of Indian Type".

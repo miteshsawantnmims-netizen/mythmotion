@@ -29,6 +29,8 @@ Type in motion has two jobs that fight each other: it must move with character, 
 12. **Hierarchy by scale.** Hero, support, whisper, with at least 3:1 between hero and support. The hero word is set big enough to be composed against the frame edges.
 13. **Set it by hand.** Break lines by sense and breath, shape the rag, kern display sizes, hang punctuation. Animate connected scripts (Devanagari, Arabic) by word or cluster, never by letter.
 14. **Move like a text animator, not a for-loop.** A soft-edged range selector, a little blur and closing tracking on the way in, and shutter motion blur on anything that moves fast. That is what makes type look made in After Effects.
+15. **No default fonts as the hero.** Poppins, Montserrat, Inter, Space Grotesk, Playfair and Bebas as the go-to read as AI. Pick from `references/fonts-pros-use.md` and write the licence route in MOTION.md.
+16. **Everything sits on a grid.** Every text block's ink starts on a column line or shares an edge with another block; nothing is almost aligned. Large type is aligned optically. Check with `motion-critic/scripts/align_check.py`.
 
 `references/kinetic-type.md` has recipes for each reveal in CSS, GSAP, Remotion and After Effects (text animators), plus lyric-video timing.
 
@@ -46,6 +48,7 @@ Type in motion has two jobs that fight each other: it must move with character, 
 
 ## Reference files
 
+- `references/fonts-pros-use.md` — the faces studios actually set (with foundries and licence routes), free pro-grade sources (Fontshare, Velvetyne, Collletttivo), Devanagari picks, and the defaults that read as AI.
 - `references/reference-library.md` — real title sequences, music and lyric videos, desi hip-hop: what they set, why, and the free faces that get the same voice. Pick one reference before setting type.
 - `references/typesetting-for-motion.md` — the furniture audit, hierarchy, hand typesetting, Devanagari, translations, ad-libs, texture. Read it before any lyric, title or caption work.
 - `references/kinetic-type.md` — reveal recipes per engine, stagger patterns, lyric and caption timing, variable fonts.

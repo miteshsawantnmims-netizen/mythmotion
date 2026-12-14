@@ -1,6 +1,6 @@
 {
   "name": "mythmotion",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "A motion studio in a skill kit: concept-first art direction, organic motion, editing craft, anti-AI-slop detailing, presets, engine output (Remotion, GSAP, CSS, Lottie, After Effects) and a render-critique loop.",
   "author": { "name": "mythmotion contributors" },
   "license": "MIT",

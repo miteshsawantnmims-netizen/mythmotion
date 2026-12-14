@@ -104,3 +104,17 @@ Pablo Ferro's hand-lettered titles, Kyle Cooper's hand-made type for *Se7en*. Ly
 way since Prince's "Sign o' the Times" video (1987), which is nothing but typography set to the song.
 Bob Dylan's cue cards in "Subterranean Homesick Blues" show the same thing done by hand. In each case the type
 is the performance, and there is nothing in the corners.
+
+## Layout grid and alignment
+
+Text that floats is the most visible sign of an unmade frame. Before animating, draw the grid and put every block on it.
+
+1. **Margins.** Title-safe margin 6–10% of the short side; in 9:16 also keep clear of the platform UI (top 12%, bottom 20%, right 14%).
+2. **Columns.** 12 columns for 16:9, 6 for 9:16 and 4:5, with a gutter of 2% of the width. Every text block starts on a column line. Big type may *cross* the frame edge on purpose (run off), but it never stops just short of it.
+3. **Align by ink, not by box.** Side bearings, highlight padding and italics push the visible letter off the line. Pull each block left by its first glyph's bearing (optical margin), and let highlight pills hang into the margin so the text inside them aligns.
+4. **Nothing almost aligned.** Two edges 2–12 px apart at 1080p read as a mistake. Align them exactly or separate them clearly (at least one column).
+5. **Move blocks as units.** If a headline drifts, its kicker, rule and attribution drift with it, or the alignment breaks during the hold.
+6. **Centre means centre.** Centred type sits on the frame centre within 1 px, measured on ink.
+7. **Baselines share a rhythm.** Space lines and blocks from a baseline unit (for example 8 px at 1080p) so the gaps repeat.
+
+Check every piece with `motion-critic/scripts/align_check.py`. It measures the real ink on the rendered frames, skips text still in motion, and flags SAFE, GRID, NEAR and CENTRE problems. Canvas renderers expose `window.textBoxes()`.

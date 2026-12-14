@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 (2026-12-14)
+
+- Sync is now a hard gate. `motion-critic/scripts/sync_report.py` measures every word, cut and hit against real vocal onsets and beats in frames, and `--snap` moves them onto the onsets.
+- Alignment is now a hard gate. `motion-critic/scripts/align_check.py` measures the real ink of every settled text block on the rendered frames, against the grid, the safe area and other blocks.
+- A layout grid and optical-alignment section in `typesetting-for-motion.md`.
+- `type-and-color/references/fonts-pros-use.md`: faces studios actually set, with foundry and licence route, free pro-grade sources, Devanagari picks, and the defaults that read as AI.
+
 ## 1.2.0 (2026-12-14)
 
 - New `type-and-color/references/reference-library.md`: real title sequences (Saul Bass, Pablo Ferro, Se7en, Fincher), music and lyric videos, hip-hop lettering and desi hip-hop, with the free fonts behind each look, Devanagari pairings and a genre-to-type map.
