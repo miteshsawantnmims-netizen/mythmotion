@@ -40,9 +40,9 @@ Five presets, each done on autopilot (left) and directed with mythmotion Pro (ri
 
 ![Social reel 9:16, with the platform UI zones shown in red](examples/gallery/social-reel.gif)
 
-## Style library: 22 styles studied from real work
+## Style library: 27 styles studied from real work
 
-Se7en's scratched titles, Saul Bass's bars and cut paper, Vertigo's spirals, Stranger Things' converging glow, Enter the Void's strobe, Prince and Kanye's lyric type, split-flap boards, the Apple line rise, the whip pan and more, each rebuilt as working code with our own type. **[Watch all 22 →](https://miteshsawantnmims-netizen.github.io/mythmotion/styles/)** Three recipes are free in [`style-samples.md`](skills/type-and-color/references/style-samples.md); all 22 come with Pro, with frame-by-frame breakdowns and After Effects steps.
+Se7en's scratched titles, Saul Bass's bars and cut paper, Vertigo's spirals, Stranger Things' converging glow, Enter the Void's strobe, Prince and Kanye's lyric type, split-flap boards, the Apple line rise, the whip pan, shape bursts, circle wipes, squash-and-stretch drops, grid waves and more, each rebuilt as working code with our own type. **[Watch all 27 →](https://miteshsawantnmims-netizen.github.io/mythmotion/styles/)** Three recipes are free in [`style-samples.md`](skills/type-and-color/references/style-samples.md); all 27 come with Pro, with frame-by-frame breakdowns and After Effects steps.
 
 ## The skills
 
@@ -81,7 +81,10 @@ The free edition is the trailer: it teaches an agent to direct, move things orga
 | Render any seek(t) page to MP4, contact sheets, flash and hold checks | ✓ | ✓ plus auto scoring and CRITIQUE.md each round |
 | Anti-AI-slop detailing pass from working editors (`human-touch`) | quick 10-point check | ✓ 45+ tells with fixes in AE, Premiere and code, plus the After Effects text-animator look in code |
 | Editing craft, scene continuity, presets, engine guides (Remotion, HyperFrames, GSAP, Lottie, AE) | | ✓ |
-| **Style library**: 22 styles from real title sequences and music videos, working code, breakdowns, AE steps | 3 samples + gallery | ✓ all 22 |
+| **Style library**: 27 styles from real title sequences, music videos and shape-led motion, working code, breakdowns, AE steps | 3 samples + gallery | ✓ all 27 |
+| **Lyric lock**: every word placed on its sung onset, audit track with clicks, fails if anything drifts past 1 frame | | ✓ |
+| **Audio QC**: clipping, true peak, clicks at cuts, loudness, and a check that the clean edit really removes the words | | ✓ |
+| **Hyperactive motion playbook**: exact easing values, layered hit timing, shape-led transitions | | ✓ |
 | **Lyric sync**: listens to the song and times every word | | ✓ |
 | Audio-reactive motion, data motion, 3D and shaders, character animation | | ✓ |
 | Footage editing: dead-air removal, music ducking, 9:16 reframing | | ✓ |

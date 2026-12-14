@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0 (2026-12-14)
+
+- Style gallery grows to 27: shape burst, circle-wipe chain, squash-and-stretch drop, bar sweep and grid wave, all with strong expo and back easing.
+- Pro adds lyric lock (words placed on sung onsets, fails on drift), audio QC and a hyperactive-motion playbook.
+
 ## 1.4.0 (2026-12-14)
 
 - Style library gallery: 22 styles studied from real title sequences, music videos and editors' moves, previewed at `docs/styles/`.
