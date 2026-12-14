@@ -56,7 +56,7 @@ footer{{margin:96px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 <header><div class="kicker">mythmotion · open source · MIT</div>
 <h1>Motion that doesn't look <em>generated.</em></h1>
 <p class="lede">Free agent skills that make Claude Code, Cursor and Codex work like a motion designer and editor: feeling first, a written motion language, organic physics, editing craft, an anti-AI-slop detailing pass, and a critic that judges real rendered frames.</p>
-<div class="cta"><a class="btn" href="{GH}">Get the free kit on GitHub</a><a class="btn ghost" href="https://gumroad.com/l/mythmotion-pro">mythmotion Pro: ₹399 for the first 15</a></div>
+<div class="cta"><a class="btn" href="{GH}">Get the free kit on GitHub</a><a class="btn ghost" href="https://gumroad.com/l/mythmotion-pro?code=LAUNCH15">mythmotion Pro: ₹399 for the first 15</a></div>
 </header>
 <pre>curl -fsSL {RAW}/install.sh | bash               # Claude Code
 curl -fsSL {RAW}/install.sh | bash -s -- cursor  # Cursor
