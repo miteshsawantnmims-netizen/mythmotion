@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0 (2026-12-14)
+
+- Style library gallery: 22 styles studied from real title sequences, music videos and editors' moves, previewed at `docs/styles/`.
+- `type-and-color/references/style-samples.md`: three full recipes (line rise, poster slam, whip pan) with breakdowns, AE steps and code.
+
 ## 1.3.0 (2026-12-14)
 
 - Sync is now a hard gate. `motion-critic/scripts/sync_report.py` measures every word, cut and hit against real vocal onsets and beats in frames, and `--snap` moves them onto the onsets.

@@ -48,6 +48,7 @@ Type in motion has two jobs that fight each other: it must move with character, 
 
 ## Reference files
 
+- `references/style-samples.md`: 3 of the 22 studied styles (Apple-style line rise, condensed poster slam, whip pan) with breakdowns, AE steps and code. All 22 are previewed at `docs/styles/`.
 - `references/fonts-pros-use.md` — the faces studios actually set (with foundries and licence routes), free pro-grade sources (Fontshare, Velvetyne, Collletttivo), Devanagari picks, and the defaults that read as AI.
 - `references/reference-library.md` — real title sequences, music and lyric videos, desi hip-hop: what they set, why, and the free faces that get the same voice. Pick one reference before setting type.
 - `references/typesetting-for-motion.md` — the furniture audit, hierarchy, hand typesetting, Devanagari, translations, ad-libs, texture. Read it before any lyric, title or caption work.

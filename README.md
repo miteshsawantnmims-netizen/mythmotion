@@ -40,6 +40,10 @@ Five presets, each done on autopilot (left) and directed with mythmotion Pro (ri
 
 ![Social reel 9:16, with the platform UI zones shown in red](examples/gallery/social-reel.gif)
 
+## Style library: 22 styles studied from real work
+
+Se7en's scratched titles, Saul Bass's bars and cut paper, Vertigo's spirals, Stranger Things' converging glow, Enter the Void's strobe, Prince and Kanye's lyric type, split-flap boards, the Apple line rise, the whip pan and more, each rebuilt as working code with our own type. **[Watch all 22 →](https://miteshsawantnmims-netizen.github.io/mythmotion/styles/)** Three recipes are free in [`style-samples.md`](skills/type-and-color/references/style-samples.md); all 22 come with Pro, with frame-by-frame breakdowns and After Effects steps.
+
 ## The skills
 
 | Skill | What it does |
@@ -62,6 +66,8 @@ Five presets, each done on autopilot (left) and directed with mythmotion Pro (ri
 | `video_checks.py` | One-frame pops, loop seams (position and velocity), and a screening check for general and red flashes (WCAG 2.3.1) |
 | `loudness.sh` | Integrated LUFS, true peak and loudness range against delivery targets |
 | `captions_check.py` | SRT/VTT reading speed, line length, line count, duration and gaps |
+| `sync_report.py` | Hard gate: every word, cut and hit against the real vocal onsets and beats, in frames; `--snap` fixes them |
+| `align_check.py` | Hard gate: the real ink of every settled text block against the grid, safe area and other blocks |
 | `beat_grid.py` | Beat frames for a BPM and frame rate, rounded cumulatively so cuts don't drift, or detected from audio |
 
 ## Free vs Pro
@@ -75,6 +81,7 @@ The free edition is the trailer: it teaches an agent to direct, move things orga
 | Render any seek(t) page to MP4, contact sheets, flash and hold checks | ✓ | ✓ plus auto scoring and CRITIQUE.md each round |
 | Anti-AI-slop detailing pass from working editors (`human-touch`) | quick 10-point check | ✓ 45+ tells with fixes in AE, Premiere and code, plus the After Effects text-animator look in code |
 | Editing craft, scene continuity, presets, engine guides (Remotion, HyperFrames, GSAP, Lottie, AE) | | ✓ |
+| **Style library**: 22 styles from real title sequences and music videos, working code, breakdowns, AE steps | 3 samples + gallery | ✓ all 22 |
 | **Lyric sync**: listens to the song and times every word | | ✓ |
 | Audio-reactive motion, data motion, 3D and shaders, character animation | | ✓ |
 | Footage editing: dead-air removal, music ducking, 9:16 reframing | | ✓ |
