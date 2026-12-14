@@ -25,6 +25,8 @@
 - Lead subject fills 60–85% of the usable frame in feature shots, or negative space is clearly intentional.
 - Alignments: shared left edges, equal spacing in lists, consistent margins, title-safe respected.
 - Type: hierarchy, tracking on display sizes, no widows on key lines, real fonts.
+- Furniture audit: list every element that is not the words, the title card or the concept. Anything decorative, invented or unreadable on a phone (timecodes, counters, coordinates, meters, grids, tiny tracked monospace labels) caps Composition and design at 2 until it is removed.
+- Type motion: per-letter fade-ups with no blur, no tracking change and no motion blur look generated. Score Polish no higher than 3.
 - Fix: re-layout on a grid; enlarge the hero; remove decorative clutter.
 
 ## 6. Timing and rhythm

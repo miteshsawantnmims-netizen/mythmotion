@@ -50,6 +50,27 @@ Use for emphasis on one word, not for whole paragraphs. Pick fonts with real var
 - Each line appears 2–6 frames *before* it is sung (eye needs to land) and stays until the next line or for its sung length + 0.3 s.
 - Emphasise the sung word (weight, colour or scale) at its exact timestamp; the rest of the line stays readable.
 - Big moments (chorus, title line) get the one typographic "event" of the section.
+- Nothing persistent rides on top of the lyric: no corner title, timecode, BPM, meter or section counter. See `typesetting-for-motion.md`.
+
+## The After Effects text-animator look (short version)
+
+What separates type that looks edited in After Effects from type that looks generated:
+
+1. **Range selector, not a stagger.** Each unit's progress comes from a selector sweeping across the line with a soft edge (smoothness 30–60%) and an eased amount, so several letters are mid-move at once.
+2. **Something besides opacity animates:** per-unit blur (10–14 px → 0), tracking closing (−30 → 0) and a small y travel, all driven by the same selector.
+3. **Shutter motion blur** on every fast move (180°, 8–16 sub-frames); holds stay sharp.
+4. **Track-matte reveals** (text rising from behind its own line mask) instead of fade-ups.
+
+```js
+// p for unit i of n, selector sweeping over [start, start+dur]
+function sel(i, n, t, start, dur, s = 0.4) {
+  const off = Math.min(1, Math.max(0, (t - start) / dur)) * (1 + s), u = (i + 0.5) / n;
+  const p = Math.min(1, Math.max(0, (off - u) / s));
+  return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+}
+```
+
+mythmotion Pro's `after-effects-craft` has the full set in code: Echo, Glow, Turbulent Displace, 3D layers with depth of field, stroke-on and Premiere-style edits.
 - Keep the type style consistent; vary composition and scale between sections instead.
 
 ## Counters

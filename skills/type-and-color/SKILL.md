@@ -25,6 +25,10 @@ Type in motion has two jobs that fight each other: it must move with character, 
 8. **Two families maximum.** One display, one text. Use weight and size for hierarchy.
 9. **Safe areas.** Keep text inside title-safe (≈ 90% of frame; 5% margins). On 9:16, keep clear of the platform UI (top ~12%, bottom ~20–22%, right ~12%).
 10. **Contrast.** Settled text meets WCAG AA: 4.5:1 for normal text, 3:1 for large. Over footage use a scrim, plate or shadow, not a guessed colour.
+11. **No corner furniture.** Nothing on screen except the words, the title card and elements the concept needs. No timecodes, BPM or bar counters, meters, coordinates, "01 / 03", grids or tiny tracked monospace labels. Run the furniture audit in `references/typesetting-for-motion.md` on every frame.
+12. **Hierarchy by scale.** Hero, support, whisper, with at least 3:1 between hero and support. The hero word is set big enough to be composed against the frame edges.
+13. **Set it by hand.** Break lines by sense and breath, shape the rag, kern display sizes, hang punctuation. Animate connected scripts (Devanagari, Arabic) by word or cluster, never by letter.
+14. **Move like a text animator, not a for-loop.** A soft-edged range selector, a little blur and closing tracking on the way in, and shutter motion blur on anything that moves fast. That is what makes type look made in After Effects.
 
 `references/kinetic-type.md` has recipes for each reveal in CSS, GSAP, Remotion and After Effects (text animators), plus lyric-video timing.
 
@@ -42,5 +46,6 @@ Type in motion has two jobs that fight each other: it must move with character, 
 
 ## Reference files
 
+- `references/typesetting-for-motion.md` — the furniture audit, hierarchy, hand typesetting, Devanagari, translations, ad-libs, texture. Read it before any lyric, title or caption work.
 - `references/kinetic-type.md` — reveal recipes per engine, stagger patterns, lyric and caption timing, variable fonts.
 - `references/color-script.md` — colour scripting, OKLCH interpolation, palette roles, floods and wipes.

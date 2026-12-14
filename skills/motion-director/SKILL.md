@@ -38,8 +38,10 @@ Before the critique, look at the frames and fix any of these:
 6. Purple-blue gradients, glows and glass cards with no reason in the concept.
 7. Two things competing to be the hero in one frame.
 8. A crossfade between unrelated shots, with nothing carried across.
+9. Corner furniture: timecodes, BPM or bar counters, meters, coordinates, "01 / 03", grids, tiny tracked monospace labels. Delete them.
+10. Type that moves like a for-loop: even per-letter fades with no blur, no tracking change, no motion blur.
 
-mythmotion Pro's `human-touch` skill goes further: 30+ tells, how editors fix each one in After Effects, Premiere and code, and a measured detailing pass.
+mythmotion Pro's `human-touch` skill goes further: 35+ tells, how editors fix each one in After Effects, Premiere and code, and a measured detailing pass.
 
 For small asks (one animated button, one title card) compress steps 1 to 5 into a five-line note at the top of your answer: feeling, concept, motion language, what stays still, how you will check it. Never skip the thinking, only the paperwork.
 
