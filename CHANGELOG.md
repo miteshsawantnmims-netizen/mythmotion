@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 (2026-12-14)
+
+- Typography: new `type-and-color/references/typesetting-for-motion.md` (furniture audit, hierarchy, hand typesetting, Devanagari, translations, ad-libs, texture) and rules 11-14.
+- The After Effects text-animator look in `kinetic-type.md`.
+- The critic caps the composition score while HUD corner furniture or fake data labels remain.
+- The director's quick slop check grows to 10 points.
+
 ## 1.0.0 (2026-12-14)
 
 First public release as **mythmotion** (free edition).
