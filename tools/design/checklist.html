@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IS;src:url(InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:JBM;src:url(JetBrainsMono.ttf)}
+@page{size:A4;margin:0}
+*{margin:0;box-sizing:border-box}
+html,body{background:#efe9df;color:#14110f;font-family:"Inter Display",Inter,sans-serif}
+.page{width:210mm;height:297mm;padding:18mm 18mm 16mm;position:relative;page-break-after:always;overflow:hidden}
+.mono{font-family:JBM,monospace;font-size:7.5pt;letter-spacing:.16em;text-transform:uppercase;color:#7d746a}
+.top{display:flex;justify-content:space-between}.top b{color:#14110f;font-weight:500}
+h1{margin-top:14mm;font-size:46pt;line-height:.95;letter-spacing:-.035em;font-weight:700;width:150mm}
+h1 em{font-family:IS;font-weight:400;color:#d9482b;font-size:54pt;letter-spacing:-.01em}
+.dek{margin-top:5mm;width:120mm;font-size:10.5pt;line-height:1.5;color:#3d3833}
+.list{margin-top:8mm;border-top:1px solid #cfc6b9}
+.item{display:grid;grid-template-columns:12mm 1fr 62mm;gap:5mm;padding:2.35mm 0;border-bottom:1px solid #d9d1c5;align-items:baseline}
+.n{font-family:JBM,monospace;font-size:8pt;color:#d9482b;letter-spacing:.1em}
+.t{font-size:10.5pt;font-weight:600;letter-spacing:-.005em;line-height:1.3}
+.f{font-size:8.6pt;line-height:1.4;color:#5a534c}
+.f b{color:#14110f;font-weight:600}
+.head{display:grid;grid-template-columns:12mm 1fr 62mm;gap:5mm;padding-bottom:2mm}
+.foot{position:absolute;left:18mm;right:18mm;bottom:14mm;display:flex;justify-content:space-between;border-top:1px solid #cfc6b9;padding-top:3mm}
+.dark{background:#121010;color:#efe9df}
+.dark h1{margin-top:60mm}
+.dark .dek{color:#c9c1b6;width:130mm}
+.dark .mono{color:#8d847a}.dark .top b{color:#efe9df}
+.dark .foot{border-color:#2b2724}
+.cols{margin-top:14mm;display:grid;grid-template-columns:1fr 1fr;gap:8mm;width:150mm}
+.cols div{border-top:1px solid #2b2724;padding-top:3mm;font-size:9.5pt;line-height:1.45;color:#c9c1b6}
+.cols b{display:block;color:#efe9df;font-weight:600;margin-bottom:1mm}
+.cta{margin-top:16mm;font-size:13pt;font-weight:600}
+.cta a{color:#e0502f;text-decoration:none;border-bottom:1px solid #e0502f}
+.price{margin-top:3mm;font-size:9.5pt;color:#8d847a}
+</style></head><body>
+<div class="page">
+ <div class="top mono"><span><b>mythstudios</b> / field notes 01</span><span>free · share it</span></div>
+ <h1>The AI-slop checklist for <em>motion.</em></h1>
+ <p class="dek">Twelve things that make an animation read as generated, and what a working motion designer does instead. Check your frames, not your code.</p>
+ <div class="list">
+  <div class="head mono"><span>#</span><span>the tell</span><span>what a designer does</span></div>
+  <div class="item"><span class="n">01</span><span class="t">Everything enters at once, or on one even stagger.</span><span class="f">Give the piece a <b>hero</b>. It moves first; the rest follows on uneven offsets.</span></div>
+  <div class="item"><span class="n">02</span><span class="t">One ease on every move, usually the library default.</span><span class="f">Ease by <b>weight</b>: heavy things accelerate late, light things settle fast.</span></div>
+  <div class="item"><span class="n">03</span><span class="t">Scale from zero, or fade up 20 px, as the only entrance.</span><span class="f">Entrances that come from the <b>concept</b>: a mask, a fold, a cut, a draw-on.</span></div>
+  <div class="item"><span class="n">04</span><span class="t">Frame 0 is empty.</span><span class="f">Frame 0 is the <b>thumbnail</b>. Something designed is on screen from the first frame.</span></div>
+  <div class="item"><span class="n">05</span><span class="t">A hold where nothing moves for over two seconds.</span><span class="f">Hold to read, then keep it <b>alive</b>: drift, grain, a slow settle.</span></div>
+  <div class="item"><span class="n">06</span><span class="t">Purple-blue gradients, glows and glass with no reason.</span><span class="f">A palette from the <b>brief</b>, one accent, used where the eye should go.</span></div>
+  <div class="item"><span class="n">07</span><span class="t">Two things compete to be the hero in one frame.</span><span class="f">One idea per frame. <b>Demote</b> the second, or give it its own beat.</span></div>
+  <div class="item"><span class="n">08</span><span class="t">Crossfades between unrelated shots.</span><span class="f"><b>Carry</b> a shape, colour or direction across every cut.</span></div>
+  <div class="item"><span class="n">09</span><span class="t">Cuts that ignore the music.</span><span class="f">Cut on the <b>downbeat</b> or on action; hold on the drop.</span></div>
+  <div class="item"><span class="n">10</span><span class="t">Perfectly clean, flat, digital frames.</span><span class="f">Add <b>texture</b>: grain, sub-frame motion blur, a camera with mass.</span></div>
+  <div class="item"><span class="n">11</span><span class="t">Two elements doing the identical move together.</span><span class="f"><b>Offset</b> them by a few frames and vary the amount. Twins look mechanical.</span></div>
+  <div class="item"><span class="n">12</span><span class="t">A whoosh on every transition.</span><span class="f">Sound is <b>sparse and specific</b>: a few real hits, tied to the concept.</span></div>
+ </div>
+ <div class="foot mono"><span>mythmotion · free on github</span><span>01 / 02</span></div>
+</div>
+<div class="page dark">
+ <div class="top mono"><span><b>mythstudios</b> / field notes 01</span><span>02</span></div>
+ <h1>Twelve is the <em>start.</em></h1>
+ <p class="dek">mythmotion Pro teaches your agent the full detailing pass from working After Effects and Premiere editors, then renders the piece, looks at the frames and fixes the biggest problem, round after round.</p>
+ <div class="cols">
+  <div><b>30+ tells, with the fix</b>How editors correct each one in After Effects, Premiere and code.</div>
+  <div><b>12 directed templates</b>Stings, titles, lower thirds, lyrics and stats in every format.</div>
+  <div><b>Lyric sync that listens</b>Times every word to the song, ready for kinetic type.</div>
+  <div><b>Launch video kit</b>One JSON file about your product in, a finished launch film out.</div>
+ </div>
+ <p class="cta">Free kit: <a href="https://github.com/miteshsawantnmims-netizen/mythmotion">github.com/miteshsawantnmims-netizen/mythmotion</a></p>
+ <p class="price">mythmotion Pro is linked at the top of the repo.</p>
+ <div class="foot mono"><span>mythstudios</span><span>directed, not generated</span></div>
+</div>
+</body></html>

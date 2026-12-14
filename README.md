@@ -1,5 +1,9 @@
 # mythmotion
 
+![mythmotion: motion that looks directed, not generated](docs/assets/hero.jpg)
+
+<p align="center"><a href="#install"><b>Install free</b></a> &nbsp;·&nbsp; <a href="docs/assets/ai-slop-checklist.pdf"><b>Free AI-slop checklist (PDF)</b></a> &nbsp;·&nbsp; <a href="https://gumroad.com/l/mythmotion-pro"><b>Get mythmotion Pro</b></a></p>
+
 **A motion studio in a skill kit.** Free agent skills for Claude Code, Cursor and Codex that make an AI agent work like a motion designer and editor with taste: feeling first, a written motion language, organic physics, editing craft, a detailing pass that removes the "AI look", and a render-critique loop that judges real frames.
 
 ![Generic vs directed: the same headline, cards and end card, animated on autopilot (left) and directed with this kit (right)](examples/generic-vs-directed/preview.gif)
@@ -80,7 +84,9 @@ The free edition is the trailer: it teaches an agent to direct, move things orga
 | Remotion and HyperFrames starters, A/B eval suite | single-file HTML starter | ✓ |
 | Reference video to style tokens, brand tokens from a logo | | ✓ |
 
-**[Get mythmotion Pro](PRO_LINK)** · launch price ₹399 for the first 15 buyers, then ₹999. Lifetime updates.
+[![mythmotion Pro](docs/store/pro-cover.jpg)](https://gumroad.com/l/mythmotion-pro)
+
+**[Get mythmotion Pro on Gumroad](https://gumroad.com/l/mythmotion-pro)**: ₹399 for the first 15 buyers, then ₹999. Includes a launch video kit for your own product, 40 ready briefs, lifetime updates, and access to the private Pro repository on GitHub (give your GitHub username at checkout or reply to your receipt).
 
 ## Install
 

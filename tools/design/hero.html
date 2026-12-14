@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IS;src:url(InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:JBM;src:url(JetBrainsMono.ttf)}
+:root{--ink:#121010;--paper:#efe9df;--accent:#e0502f;--muted:#8d847a;--line:#2b2724}
+*{margin:0;box-sizing:border-box}
+html,body{width:1280px;height:640px;background:var(--ink);color:var(--paper);overflow:hidden}
+body{font-family:"Inter Display",Inter,sans-serif;position:relative}
+.grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.mono{font-family:JBM,monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.top{position:absolute;left:64px;right:64px;top:44px;display:flex;justify-content:space-between}
+.top b{color:var(--paper);font-weight:500}
+h1{position:absolute;left:62px;top:128px;width:560px;font-weight:700;font-size:78px;line-height:.98;letter-spacing:-.035em}
+h1 em{font-family:IS;font-style:italic;font-weight:400;color:var(--accent);font-size:94px;letter-spacing:-.01em;line-height:.8}
+.dek{position:absolute;left:64px;top:428px;width:440px;font-size:18px;line-height:1.45;color:#c9c1b6;letter-spacing:-.005em}
+.dek strong{color:var(--paper);font-weight:600}
+.sheet{position:absolute;right:64px;top:110px;width:560px;height:480px}
+.f{position:absolute;border:1px solid var(--line);overflow:hidden;background:#0c0b0a}
+.f img{width:100%;height:100%;object-fit:cover;display:block}
+.cap{position:absolute;font-family:JBM,monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.cap i{font-style:normal;color:var(--accent)}
+.rule{position:absolute;left:64px;right:64px;bottom:66px;height:1px;background:var(--line)}
+.spec{position:absolute;left:64px;right:64px;bottom:38px;display:flex;justify-content:space-between}
+.spec span b{color:var(--paper);font-weight:500}
+.tick{position:absolute;width:9px;height:9px;border-color:var(--muted);border-style:solid;opacity:.7}
+</style></head><body>
+<div class="top mono"><span><b>mythstudios</b>&nbsp;&nbsp;/&nbsp;&nbsp;mythmotion</span><span>for claude code · cursor · codex</span></div>
+<h1>Motion that looks <em>directed,</em><br>not generated.</h1>
+<p class="dek">Free agent skills that make Claude Code, Cursor and Codex <strong>work like a motion designer</strong>: feeling first, real physics, and a critic that judges the rendered frames.</p>
+<div class="sheet" style="top:118px;height:400px">
+  <div class="f" style="left:0;top:0;width:560px;height:315px"><img src="gvd.png"></div>
+  <div class="cap" style="left:0;top:324px"><i>L</i>&nbsp; an agent on autopilot</div>
+  <div class="cap" style="left:280px;top:324px"><i>R</i>&nbsp; same brief, directed</div>
+</div>
+<div class="rule"></div>
+<div class="spec mono"><span><b>6</b> free skills</span><span>art direction</span><span>organic motion</span><span>type &amp; colour</span><span>render critic</span><span>accessibility</span><span>open source</span></div>
+<div class="grain"></div>
+</body></html>
