@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Logo sting: generic vs directed</title>
+<link rel="stylesheet" href="frame.css"><script src="lib.js"></script>
+<style>
+#A{background:radial-gradient(circle at 50% 40%,#5b3df5,#1b1240 70%)}
+#A .logo{left:330px;top:430px;width:300px;text-align:center;color:#fff;font:800 92px/1 Inter,Arial;filter:drop-shadow(0 0 30px #a78bfa)}
+#A .ring{left:405px;top:250px;width:150px;height:150px;border-radius:50%;border:10px solid #fff;box-sizing:border-box;box-shadow:0 0 40px #a78bfa}
+#B{background:#14110f}
+#B svg{position:absolute;left:0;top:0}
+#B .mask{top:470px;width:360px;height:130px;overflow:hidden}
+#B .word{left:0;top:18px;font:900 96px/1 Inter,Arial;letter-spacing:-.04em;color:#efe9df}
+#B .tagline{left:420px;top:612px;font:700 22px/1 ui-monospace,Menlo,monospace;letter-spacing:.2em;color:#8a8178;text-transform:uppercase}
+</style></head><body>
+<div id="stage">
+ <div id="A" class="panel"><div class="tag">Generic</div><div class="ring abs"></div><div class="logo abs">NOVA</div></div>
+ <div id="B" class="panel"><div class="tag">Directed</div>
+  <svg width="960" height="1080"><g id="mark">
+   <circle id="ring" r="78" fill="none" stroke="#efe9df" stroke-width="14" stroke-linecap="round" transform="rotate(-90)"/>
+   <ellipse id="dot" rx="20" ry="20" fill="#d9482b"/></g></svg>
+  <div class="mask abs"><div class="word abs">nova</div></div>
+  <div class="tagline abs">sound for small rooms</div></div>
+ <div id="clock"></div></div>
+<script>
+const C = 2 * Math.PI * 78;
+setupGallery(4,
+ (t, P) => { // generic: everything at once, spin + overshoot + glow, then dead still
+   const p = tw(t, 0.3, 1.0, E.backOut);
+   css($(".ring", P), { s: p, r: 360 * p, o: clamp(p) });
+   css($(".logo", P), { s: p, o: clamp(p) });
+ },
+ (t, P) => { // directed: draw, drop with weight, react, reveal, breathe
+   const ring = $("#ring", P), d = tw(t, 0.15, 0.9, E.inOut);
+   ring.setAttribute("stroke-dasharray", C); ring.setAttribute("stroke-dashoffset", C * (1 - d));
+   const fall = clamp((t - 0.75) / 0.4), y = -420 + 420 * fall * fall;          // gravity: y ~ t^2
+   const land = t - 1.15, sq = land > 0 ? Math.exp(-land * 9) * Math.cos(land * 26) * 0.35 : 0;
+   const dot = $("#dot", P); dot.setAttribute("cy", t < 0.75 ? -999 : y);
+   dot.setAttribute("rx", 20 * (1 + sq)); dot.setAttribute("ry", 20 * (1 - sq)); // squash and stretch on landing
+   const k = land > 0 ? 1 - 0.05 * Math.exp(-land * 7) * Math.cos(land * 18) : 1; // ring absorbs the hit
+   const slide = tw(t, 1.35, 0.8, E.inOut), mx = 480 - 170 * slide;
+   $("#mark", P).setAttribute("transform", `translate(${mx} ${540 + 3 * noise1(3, t * 0.6)}) scale(${k})`);
+   $(".mask", P).style.left = (mx + 110) + "px";
+   css($(".word", P), { x: lerp(-380, 0, tw(t, 1.45, 0.8, E.out)) });           // wordmark slides out from behind the mark
+   const g = tw(t, 2.3, 0.7);
+   css($(".tagline", P), { x: 8 * (1 - g), o: g });
+ });
+</script></body></html>

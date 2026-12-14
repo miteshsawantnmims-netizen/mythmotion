@@ -1,0 +1,11 @@
+{
+  "name": "mythmotion",
+  "owner": { "name": "mythmotion contributors" },
+  "plugins": [
+    {
+      "name": "mythmotion",
+      "source": "./",
+      "description": "Concept-first motion design, editing and animation skills with a render-critique loop."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Explainer: generic vs directed</title>
+<link rel="stylesheet" href="frame.css"><script src="lib.js"></script>
+<style>
+#A{background:#eef2ff}
+#A .step{width:180px;text-align:center}
+#A .step i{display:block;margin:0 auto 18px;width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,#6366f1,#ec4899)}
+#A .step b{font:700 28px Inter,Arial;color:#1e1b4b}
+#A .arrow{height:6px;width:90px;background:#6366f1;border-radius:3px}
+#B{background:#efe9df}
+#B .world{left:0;top:0;width:2400px;height:1080px}
+#B .step{width:260px}
+#B .step i{display:block;width:96px;height:96px;border-radius:50%;border:6px solid #14110f;box-sizing:border-box}
+#B .step i.on{background:#d9482b;border-color:#d9482b}
+#B .step b{display:block;margin-top:22px;font:800 40px/1.05 Inter,Arial;letter-spacing:-.02em;color:#14110f}
+#B .step s{display:block;margin-top:10px;text-decoration:none;font:400 24px/1.3 Inter,Arial;color:#6b625a}
+#B svg{position:absolute;left:0;top:0}
+</style></head><body>
+<div id="stage">
+ <div id="A" class="panel"><div class="tag">Generic</div>
+  <div class="step abs" style="left:40px;top:430px"><i></i><b>Upload</b></div>
+  <div class="arrow abs" style="left:225px;top:490px"></div>
+  <div class="step abs" style="left:390px;top:430px"><i></i><b>Process</b></div>
+  <div class="arrow abs" style="left:575px;top:490px"></div>
+  <div class="step abs" style="left:740px;top:430px"><i></i><b>Share</b></div></div>
+ <div id="B" class="panel"><div class="tag">Directed</div>
+  <div class="world abs">
+   <svg width="2400" height="1080"><path id="wire" d="M 400 448 L 1060 448 L 1720 448" fill="none" stroke="#14110f" stroke-width="4" stroke-dasharray="1320" stroke-dashoffset="1320"/></svg>
+   <div class="step abs" style="left:352px;top:400px"><i></i><b>Drop a file</b><s>Any format, any size.</s></div>
+   <div class="step abs" style="left:1012px;top:400px"><i></i><b>We clean it</b><s>Silence trimmed, levels matched.</s></div>
+   <div class="step abs" style="left:1672px;top:400px"><i></i><b>Send a link</b><s>Plays anywhere, no login.</s></div></div></div>
+ <div id="clock"></div></div>
+<script>
+setupGallery(5.5,
+ (t, P) => { // generic: everything pops at the same instant, with the same bounce
+   const p = tw(t, 0.3, 0.7, E.backOut);
+   $$(".step,.arrow", P).forEach(el => css(el, { s: p, o: clamp(p) }));
+ },
+ (t, P) => { // directed: one idea at a time, the camera follows the thought, then pulls back to show the system
+   const steps = $$(".step", P), T = [0.2, 1.6, 3.0];
+   steps.forEach((s, i) => { const q = spring(t - T[i], 180, 22);
+     css(s, { y: 30 * (1 - q), o: clamp(q * 1.4) });
+     $("i", s).classList.toggle("on", t > T[i] + 0.15 && (i === 2 || t < T[i + 1] + 0.1)); });
+   const wire = $("#wire", P), w = tw(t, 1.1, 0.6, E.inOut) * 660 + tw(t, 2.5, 0.6, E.inOut) * 660;
+   wire.setAttribute("stroke-dashoffset", 1320 - w);
+   // camera: centre on the active step, then pull out to frame all three
+   const focus = [480, 1140, 1800], f = lerp(lerp(focus[0], focus[1], tw(t, 1.1, 0.8, E.inOut)), focus[2], tw(t, 2.5, 0.8, E.inOut));
+   const out = tw(t, 4.0, 1.0, E.inOut), zoom = lerp(1, 0.52, out), cx = lerp(f, 1142, out);
+   css($(".world", P), { x: 480 - cx * zoom + 3 * noise1(5, t * 0.5), y: 540 - 540 * zoom, s: zoom });
+   $(".world", P).style.transformOrigin = "0 0";
+ });
+</script></body></html>

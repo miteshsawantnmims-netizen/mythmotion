@@ -1,0 +1,25 @@
+name: validate
+on:
+  push:
+  pull_request:
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Repository checks
+        run: python3 tools/validate.py
+      - name: Install dependencies for the script tests
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy pillow playwright
+          python -m playwright install --with-deps chromium
+      - name: Render smoke test (HTML starter)
+        run: |
+          python3 -I skills/motion-critic/scripts/render_seek.py templates/html-seek-starter/index.html out/ci --dur 2 --fps 15 --w 960 --h 540
+          python3 -I skills/motion-critic/scripts/video_checks.py flash out/ci/film.mp4
+      - name: Installer
+        run: |
+          mkdir -p /tmp/p && cd /tmp/p && bash "$GITHUB_WORKSPACE/install.sh" cursor project && test -f .cursor/skills/motion-director/SKILL.md

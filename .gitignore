@@ -1,0 +1,9 @@
+out/
+frames/
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+*.mp4
+!examples/**/*.mp4
+.hyperframes/

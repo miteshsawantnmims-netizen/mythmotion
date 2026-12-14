@@ -1,0 +1,9 @@
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;display:flex;font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+.panel{position:relative;width:960px;height:1080px;overflow:hidden}
+.panel+.panel{border-left:2px solid #000}
+.tag{position:absolute;left:28px;top:24px;z-index:50;font:700 20px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:4px}
+#A .tag{background:#3a3a3a;color:#bbb}#B .tag{background:#efe9df;color:#14110f}
+.abs{position:absolute;will-change:transform,opacity}
+#clock{position:absolute;right:20px;bottom:16px;z-index:60;font:14px ui-monospace,monospace;color:#777}
+body.render #clock{display:none}

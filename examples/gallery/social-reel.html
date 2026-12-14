@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Social reel: generic vs directed</title>
+<link rel="stylesheet" href="frame.css"><script src="lib.js"></script>
+<style>
+.panel{background:#1a1a1a}
+.phone{left:210px;top:60px;width:540px;height:960px;overflow:hidden;border-radius:28px}
+.ui{position:absolute;left:0;right:0;background:rgba(255,40,40,.22);border:2px dashed rgba(255,80,80,.7);box-sizing:border-box;font:600 14px ui-monospace,monospace;color:#ffb3b3;padding:6px 10px;z-index:20}
+.ui.top{top:0;height:130px}.ui.bot{bottom:0;height:250px}.ui.side{left:auto;right:0;top:330px;width:90px;height:380px}
+#A .phone{background:linear-gradient(180deg,#f97316,#db2777)}
+#A .big{left:0;right:0;top:400px;text-align:center;font:900 64px/1 Arial;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.4)}
+#A .cap{left:30px;right:30px;bottom:60px;text-align:center;font:800 34px/1.2 Arial;color:#ff0}
+#B .phone{background:#14110f}
+#B .hook{left:44px;top:170px;width:390px;font:900 88px/.92 Inter,Arial;letter-spacing:-.04em;color:#efe9df}
+#B .hook em{font-style:normal;color:#d9482b}
+#B .cap{left:44px;width:380px;top:560px;font:800 40px/1.15 Inter,Arial;color:#efe9df}
+#B .cap span{display:inline-block;margin-right:.25em;padding:0 .08em;border-radius:6px}
+#B .cap span.on{background:#d9482b}
+#B .bar{left:44px;top:520px;height:6px;background:#d9482b;border-radius:3px}
+</style></head><body>
+<div id="stage">
+ <div id="A" class="panel"><div class="tag">Generic</div>
+  <div class="phone abs"><div class="big abs">WAIT FOR IT...</div><div class="cap abs">THIS WILL CHANGE EVERYTHING</div>
+   <div class="ui top">platform UI</div><div class="ui bot">caption + buttons</div><div class="ui side"></div></div></div>
+ <div id="B" class="panel"><div class="tag">Directed</div>
+  <div class="phone abs"><div class="hook abs">One edit. <em>Every</em> format.</div><div class="bar abs"></div>
+   <div class="cap abs"><span>One</span><span>cut</span><span>list,</span><span>every</span><span>format,</span><span>in</span><span>seconds.</span></div>
+   <div class="ui top">platform UI</div><div class="ui bot">caption + buttons</div><div class="ui side"></div></div></div>
+ <div id="clock"></div></div>
+<script>
+const words = [1.0, 1.25, 1.45, 1.9, 2.15, 2.6, 2.8];
+setupGallery(4,
+ (t, P) => { // generic: empty first frame (bad thumbnail), text under the UI, flashing colour
+   css($(".big", P), { o: tw(t, 0.8, 0.6), s: 1 + 0.03 * Math.sin(t * 8) });
+   const c = $(".cap", P); c.style.color = Math.floor(t * 4) % 2 ? "#ff0" : "#0ff"; css(c, { o: tw(t, 1.2, 0.3) });
+ },
+ (t, P) => { // directed: the hook is the thumbnail, everything lives in the safe zone, captions track the voice
+   const k = t < 1.0 ? 0 : Math.exp(-(t - 1.0) * 6) * 0.04;                     // punch-in on the first beat
+   css($(".hook", P), { s: 1 + k + 0.01 * tw(t, 0, 4, E.lin) });
+   $(".hook", P).style.transformOrigin = "0 50%";
+   $(".bar", P).style.width = 380 * tw(t, 0.8, 2.4, E.lin) + "px";
+   $$(".cap span", P).forEach((s, i) => { const q = spring(t - words[i], 260, 26);
+     css(s, { y: 14 * (1 - q), o: clamp(q * 2) });
+     s.classList.toggle("on", t >= words[i] && (i === words.length - 1 || t < words[i + 1])); });
+ });
+</script></body></html>

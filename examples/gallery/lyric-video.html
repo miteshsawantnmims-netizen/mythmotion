@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lyric video: generic vs directed</title>
+<link rel="stylesheet" href="frame.css"><script src="lib.js"></script>
+<style>
+#A{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10'><rect width='10' height='10' fill='%23223'/></svg>"),#223}
+#A .line{left:0;right:0;top:500px;text-align:center;font:700 54px Arial;color:#fff;text-shadow:3px 3px 6px #000}
+#B{background:#0f0d0c}
+#B .line{left:110px;top:420px;width:760px;font:400 84px/1.05 "EB Garamond",Georgia,serif;color:#efe9df}
+#B .line span{display:inline-block;margin-right:.24em}
+#B .line span.em{font-style:italic;color:#e8b04a}
+#B .pulse{left:112px;top:640px;width:14px;height:14px;border-radius:50%;background:#e8b04a}
+#B .glow{left:-200px;top:200px;width:1300px;height:700px;background:radial-gradient(closest-side,rgba(232,176,74,.16),transparent)}
+</style></head><body>
+<div id="stage">
+ <div id="A" class="panel"><div class="tag">Generic</div><div class="line abs">We were never made to stay</div></div>
+ <div id="B" class="panel"><div class="tag">Directed</div><div class="glow abs"></div>
+  <div class="line abs"><span>We</span><span>were</span><span class="em">never</span><br><span>made</span><span>to</span><span>stay</span></div>
+  <div class="pulse abs"></div></div>
+ <div id="clock"></div></div>
+<script>
+// word timings as lyric_sync.py would output them (seconds)
+const W = [[0.50, 0.72], [0.74, 0.98], [1.05, 1.80], [1.95, 2.25], [2.28, 2.42], [2.45, 3.40]];
+const BPM = 84, SPB = 60 / BPM;
+setupGallery(5,
+ (t, P) => { // generic: the whole line fades in early and out late, no relation to the voice
+   css($(".line", P), { o: tw(t, 0.3, 0.5) * (1 - tw(t, 4.0, 0.5)) });
+ },
+ (t, P) => { // directed: each word arrives on its syllable, the meaning word is held and coloured, the line leaves with intent
+   $$(".line span", P).forEach((s, i) => { const [a] = W[i], q = tw(t, a - 0.06, 0.35);
+     const em = s.classList.contains("em"), lift = em ? 1 + 0.06 * Math.exp(-Math.max(0, t - a) * 3) * (t > a ? 1 : 0) : 1;
+     const exit = tw(t, 3.9 + i * 0.05, 0.5, E.in);
+     css(s, { y: 18 * (1 - q) - 40 * exit, s: lift, o: q * (1 - exit) }); });
+   const b = (t % SPB) / SPB;                                                     // breathes on the beat, not on a timer
+   css($(".pulse", P), { s: 1 + 0.8 * Math.exp(-b * 8), o: 0.35 + 0.65 * Math.exp(-b * 5) });
+   css($(".glow", P), { x: 30 * noise1(7, t * 0.3), o: 0.7 + 0.3 * noise1(8, t * 0.5) });
+ });
+</script></body></html>

@@ -1,0 +1,46 @@
+---
+name: type-and-color
+description: Typography and colour in motion - kinetic type reveals, reading-time holds, type scale for video, tracking and variable-font animation, colour scripts across a piece, palette roles, OKLCH interpolation and contrast. Use when animating headlines, titles, captions, lyric or kinetic typography, or when choosing, transitioning or checking colour in an animated piece.
+---
+
+# Type and colour in motion
+
+Type in motion has two jobs that fight each other: it must move with character, and it must be read. Colour in motion has a timeline: it changes meaning as the piece progresses. This skill covers both.
+
+## Type: the rules
+
+1. **Reading first.** Text holds still long enough to read: `hold = max(1.5 s, 0.3 s × words + 0.5 s)`. Animation time does not count toward reading time. Double it for hero cards and text over moving footage.
+2. **Text being read does not move.** Sub-1% drift at most. Never loop-animate text the viewer is still reading.
+3. **Reveal with intent.** Choose one reveal method per piece (MOTION.md) and use it consistently:
+   - **Mask rise** — lines or words slide up from behind a mask (no fade). Confident, editorial.
+   - **Tracking in** — letter-spacing tightens from +60–120 to final while opacity rises. Elegant, cinematic.
+   - **Weight / width change** — variable font axis animates (e.g. wght 300 → 700, wdth 75 → 100). Modern, tactile.
+   - **Type-on** — characters appear in sequence with a cursor or none. Technical, narrative.
+   - **Scale-down slam** — word arrives from 110–130% to 100% on a beat. Energetic.
+   - **Carried word** — a word from the previous shot becomes part of the next. Continuity.
+4. **Split by meaning.** Stagger by phrase or word for speech-like rhythm; by character only for short display words. Vary the stagger to follow the spoken cadence.
+5. **Sizes for screens.** On a frame of height H: hero ≈ H/9, title ≈ H/14, subtitle ≈ H/22, captions ≈ H/24–H/18 depending on platform. Use a modular scale (1.25, 1.333 or 1.5).
+6. **Track display type tighter** (−10 to −30/1000 em) and body looser. Line height 1.05–1.2 for display, 1.35–1.5 for text.
+7. **Tabular figures for counters** so digits don't jitter while counting.
+8. **Two families maximum.** One display, one text. Use weight and size for hierarchy.
+9. **Safe areas.** Keep text inside title-safe (≈ 90% of frame; 5% margins). On 9:16, keep clear of the platform UI (top ~12%, bottom ~20–22%, right ~12%).
+10. **Contrast.** Settled text meets WCAG AA: 4.5:1 for normal text, 3:1 for large. Over footage use a scrim, plate or shadow, not a guessed colour.
+
+`references/kinetic-type.md` has recipes for each reveal in CSS, GSAP, Remotion and After Effects (text animators), plus lyric-video timing.
+
+## Colour: the rules
+
+1. **Roles, not swatches.** Define background, surface, ink, muted, accent. The accent covers ≤ 10% of the frame and means something (the hero, the action, the number).
+2. **A colour script.** Plan how the palette changes across the piece, like a film's colour script: e.g. cool and desaturated at the problem, warming through the solution, the brand accent fully present only at the payoff. Write it as a row in STORYBOARD.md.
+3. **Interpolate in OKLCH.** RGB interpolation goes muddy and dips in brightness between hues. OKLCH (or OKLab) keeps perceived lightness steady. CSS: `color-mix(in oklch, ...)`, gradients `linear-gradient(in oklch, ...)`. JS: culori or chroma.js with `oklch` mode.
+4. **Change colour with motion, not instead of it.** A colour change reads best when carried by a shape (a wipe, a flood from an object, an ink bleed), not as a global fade.
+5. **Avoid pure black and pure white** for large areas; use near-blacks and off-whites tinted toward the palette. Keep pure white for small highlights.
+6. **Light has a direction.** Shadows and highlights across all elements agree.
+7. **Check contrast and colour-blind safety.** Never encode meaning in colour alone.
+
+`references/color-script.md` covers colour scripts, OKLCH recipes, palettes by tone cell, and gradient and flood techniques.
+
+## Reference files
+
+- `references/kinetic-type.md` — reveal recipes per engine, stagger patterns, lyric and caption timing, variable fonts.
+- `references/color-script.md` — colour scripting, OKLCH interpolation, palette roles, floods and wipes.
