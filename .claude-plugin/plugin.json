@@ -1,8 +1,8 @@
 {
   "name": "mythmotion",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "A motion studio in a skill kit: concept-first art direction, organic motion, editing craft, anti-AI-slop detailing, presets, engine output (Remotion, GSAP, CSS, Lottie, After Effects) and a render-critique loop.",
   "author": { "name": "mythmotion contributors" },
   "license": "MIT",
-  "keywords": ["motion design", "animation", "video editing", "remotion", "gsap", "lottie", "after effects", "kinetic typography", "skills"]
+  "keywords": ["motion design", "animation", "video editing", "remotion", "gsap", "lottie", "after effects", "blender", "3d", "kinetic typography", "skills"]
 }

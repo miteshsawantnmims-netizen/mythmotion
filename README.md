@@ -56,6 +56,21 @@ Se7en's scratched titles, Saul Bass's bars and cut paper, Vertigo's spirals, Str
 | [`motion-accessibility`](skills/motion-accessibility/SKILL.md) | Reduced-motion design, vestibular triggers, the three-flashes rule, caption timing and placement, contrast, pause controls. |
 
 
+### Blender and 3D motion (`vendor/`)
+
+27 open-source skills chosen for motion work and copied unmodified, with [credits](CREDITS.md). Install them with `./install.sh --blender`. They need [Blender](https://www.blender.org/download/) 5.2 or newer. To work inside an open Blender window, add the free [Blender connector](https://claude.com/connectors/blender); rendering from scripts doesn't need it.
+
+| For | Skills |
+|---|---|
+| A whole film from one sentence | `blender-motion-graphics` |
+| Directing Blender live, through the connector | `blender-motion` |
+| Scenes, animation, camera, light, materials, rendering, simulation, compositing | `blender-core` and 17 more `blender-*` skills |
+| Procedural setups with artist controls | `procedural-blender-nodes` |
+| Stop-motion clay | `blender-claymation` |
+| 3D in the browser, narrated 3D explainers, title sequences | `web-3d-motion`, `explainer-video-3d`, `title-sequence-3d` |
+| Named UI, data and type effects | `motion-effects` |
+| Finding out why a shot looks wrong | `motion-design-critique` |
+
 ### Measurement scripts (`skills/motion-critic/scripts/`)
 
 | Script | Checks |
@@ -91,6 +106,7 @@ The free edition is the trailer: it teaches an agent to direct, move things orga
 | After Effects .jsx and Premiere / Resolve XML + EDL exports, AE rigs (spring, beat pulse, karaoke, studio setup) | | ✓ |
 | 12 directed templates (stings, titles, lower thirds, quote, stat, reel hook, lyric styles), batch render from a spreadsheet | | ✓ |
 | 20 transitions (HTML, Remotion, HyperFrames), 10 colour LUTs, 14 original sound effects | | ✓ |
+| Blender studio: tested motion-graphics kit with springs, kerned 3D letters, checks and resumable renders | open-source skills in `vendor/` | ✓ |
 | Remotion and HyperFrames starters, A/B eval suite | single-file HTML starter | ✓ |
 | Reference video to style tokens, brand tokens from a logo | | ✓ |
 
@@ -115,7 +131,8 @@ cd mythmotion
 ./install.sh project            # Claude Code, this project (./.claude/skills)
 ./install.sh cursor             # Cursor (~/.cursor/skills); add "project" for ./.cursor/skills
 ./install.sh codex              # Codex (~/.agents/skills); add "project" for ./.agents/skills
-./install.sh --with-vendor      # also install the vendored companion skills
+./install.sh --blender          # also install the 27 Blender and 3D motion skills
+./install.sh --with-vendor      # also install every vendored companion skill
 ```
 
 **Claude Code plugin:** `/plugin marketplace add miteshsawantnmims-netizen/mythmotion`, then `/plugin install mythmotion`.

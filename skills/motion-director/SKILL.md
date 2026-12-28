@@ -69,6 +69,7 @@ Pick by destination (the translation tables are in Pro's `motion-engines`):
 - Video file (MP4/ProRes) built in code: **Remotion**, **HyperFrames**, or an HTML page with a `seek(t)` function rendered frame by frame. Load only the Remotion or HyperFrames skills the step needs.
 - Interactive web, scroll, UI: **GSAP** or **CSS** (CSS for simple state changes, GSAP for timelines and scroll).
 - Lightweight vector loop for app or web: **Lottie** (build in AE with Bodymovin, or generate JSON).
+- Real 3D (objects, light, physics, a camera in space): **Blender**, using the skills in `vendor/` (`./install.sh --blender`). `blender-core` picks the specialist; `blender-motion-graphics` runs a whole film. Keep the brief, concept and MOTION.md from this skill in charge of the look.
 - The user works in After Effects: **AE expressions** and rig notes, plus a shot-by-shot spec they can execute.
 
 If the user names an engine, use it. If they name none and want a video, default to Remotion when a Node project exists, otherwise a single-file HTML `seek(t)` page plus a render script.
