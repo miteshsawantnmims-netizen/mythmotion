@@ -65,7 +65,7 @@ curl -fsSL {RAW}/install.sh | bash -s -- codex   # Codex</pre>
 <div class="gallery">{gal}</div>
 <h2>How it works</h2><p class="sub">The order working studios use, taught to an agent.</p>
 <ol class="steps"><li>Decide what it should <b>feel</b> like before any keyframe.</li><li>Write the <b>rules</b>: a MOTION.md with curves, timings and a never list.</li><li>Make it <b>physical</b>: weight, overlap, settle, texture, a camera with mass.</li><li>Design <b>time</b>: rhythm, cuts on the beat or on action, holds long enough to read.</li><li><b>Carry</b> something across every cut.</li><li>Do the <b>detailing pass</b> working editors do in After Effects and Premiere.</li><li><b>Critique the render</b>, not the code, and fix the biggest gap first.</li></ol>
-<h2>The free skills</h2><p class="sub">Start with motion-director. mythmotion Pro adds 16 more skills, 12 templates, 20 transitions, LUTs, sound effects and After Effects rigs.</p>
+<h2>The free skills</h2><p class="sub">Start with motion-director. mythmotion Pro adds 17 more skills, 12 templates, 20 transitions, LUTs, sound effects and After Effects rigs.</p>
 <div class="grid">{cards}</div>
 <h2>Works with your tools</h2>
 <p class="sub">Remotion, HyperFrames, GSAP, CSS, Lottie and After Effects expressions. Hands off to After Effects (.jsx), Premiere and Resolve (XML, EDL). Times lyrics to the audio, word by word.</p>

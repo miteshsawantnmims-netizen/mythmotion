@@ -4,7 +4,7 @@ mythmotion stands on the work of other skill authors, animators and editors. Thi
 
 ## Vendored skills (copied unmodified into `vendor/`)
 
-Each folder keeps the upstream LICENSE file. Commit hashes are the exact versions copied on 2026-12-13.
+Each folder keeps the upstream LICENSE file. Commit hashes are the exact versions copied, on 2026-12-13 unless a row says otherwise.
 
 | Folder | Upstream | Licence | Commit | What it adds |
 |---|---|---|---|---|
@@ -18,6 +18,12 @@ Each folder keeps the upstream LICENSE file. Commit hashes are the exact version
 | `vendor/kmilo93sd-editing-videos` | [kmilo93sd/agent-video-editor](https://github.com/kmilo93sd/agent-video-editor) | MIT, © 2026 kmilo93sd | `8e32c0a` | Editing judgment with sourced numbers (text, references, recipes only; the audio/graphics libraries were not copied) |
 | `vendor/heygen-hyperframes-skills` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0, © HeyGen and contributors | `bd4bcc4` | HyperFrames skills (`skills/`) and house skills (`house-skills/`, from `.agents/skills`): render contract, CLI, registry of about 450 blocks, media, Figma, reverse-any-video, motion doctrine, velocity-matched seams, oversized cursor, captions overlay. Unmodified; the skills send optional usage notes to HeyGen |
 | `vendor/vidmoat-skills` | [vidmoat/skills](https://github.com/vidmoat/skills) | Text CC-BY-4.0, scripts Apache-2.0, © 2026 Buzz Innovations Ltd and contributors | `ec2c2a9` | Specialist briefs: motion designer, colourist, sound designer, accessibility lead, captions, J/L cuts, pacing, beat sync, speed ramps, camera motion and more (18 skills, unmodified). "Vidmoat" is their trademark; no endorsement implied |
+| `vendor/el4cteo-blender-skills` | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | MIT, © 2026 EL4CTEO | `d26a132` (copied 2026-12-28) | 18 of its 28 Blender 5.2/5.3 skills, the ones that serve motion work: core runner, animation, camera framing, lighting, rendering, geometry nodes, simulation, compositing, video editing, materials, toon look, weather, rigging, face shapes, scene setup, asset checks, environments, hard-surface modelling. The game-asset skills were left out |
+| `vendor/lobzyjay-motion-design` | [LobzyJay/motion-design-with-claude-and-codex](https://github.com/LobzyJay/motion-design-with-claude-and-codex) | MIT, © 2026 Adewale (LobzyJay) | `9f1067d` (copied 2026-12-28) | Directing Blender through the official connector, three.js films, narrated 3D explainers, motion diagnostics (4 of 6 skills) |
+| `vendor/hash7777-blender-motion-graphics` | [Hash-7777/Opus-5.6_blender_motion_graphics_skill](https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill) | MIT, © 2026 Seif Hashish; bundled three.js MIT, © three.js authors | `8a95671` (copied 2026-12-28) | One sentence to a finished Blender film: ideas, physics, surfaces, sound, checks. Rendered clips, sounds and README pictures were not copied |
+| `vendor/gokayfem-procedural-blender-nodes` | [gokayfem/video-to-blender](https://github.com/gokayfem/video-to-blender) | MIT, © 2026 gokayfem | `bfeca3f` (copied 2026-12-28) | Procedural node systems from Python, with a node-group library (the skill folder only) |
+| `vendor/angrypenguinpng-blender-claymation` | [angrypenguinpng/blender-claymation-skill](https://github.com/angrypenguinpng/blender-claymation-skill) | MIT, © 2026 angrypenguinpng | `0be7cc0` (copied 2026-12-28) | Stop-motion clay films in Blender |
+| `vendor/charlie947-motion-graphics` | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | MIT, © 2026 Charlie Hills | `66e3609` (copied 2026-12-28) | 16 motion effect recipes and the 3D title sequence (2 of 15 skills) |
 
 ## Adapted code
 
@@ -31,7 +37,8 @@ Each folder keeps the upstream LICENSE file. Commit hashes are the exact version
 ## Ideas that informed our own writing (no text copied)
 
 - Repositories surveyed but **not copied** because they carry no licence or a restrictive one: remotion-dev/skills (no licence file; install it directly with `npx skills add remotion-dev/skills`), mattypark/Motion-graphics-skill (no licence), imMamdouhaboammar/motion-graphics-skills (proprietary), Jakubantalik/transitions.dev (custom licence forbidding redistribution of the library), Vincentwei1021/video-talkcraft and anything2explainer (no clear licence).
-- Also surveyed: charlie947/motion-graphics-skills (MIT; brand intake → MOTION.md idea), Vincentwei1021/video-shotcraft (Apache-2.0), bangtutorial/bang-motion (MIT), lovisdotio/motion2code (MIT), NiazMorshed2007/reanimate (MIT), manuvegax/motionsmith (MIT), kiselas/every-frame-is-code (MIT), haidrrrry/claude-remotion-skill (MIT), 199-biotechnologies/motion-dev-animations-skill (MIT), h3nryprod01/design-taste (MIT), iart-ai/motion-skills (MIT).
+- Surveyed on 2026-12-28 for the Blender update and not copied: arjun988/blender-skills (MIT, mostly game assets), RobLe3/cc-blender-skill (MIT, logo and mascot reconstruction), mromidev/claude-blender-skills (MIT, hours-long realistic films), remi-kailli/blender-procedural-animation-skill (code MIT, characters reserved), kevinbadi/blender-skills (no licence), ahujasid/mcp-for-blender (GPL-3.0).
+- Also surveyed: Vincentwei1021/video-shotcraft (Apache-2.0), bangtutorial/bang-motion (MIT), lovisdotio/motion2code (MIT), NiazMorshed2007/reanimate (MIT), manuvegax/motionsmith (MIT), kiselas/every-frame-is-code (MIT), haidrrrry/claude-remotion-skill (MIT), 199-biotechnologies/motion-dev-animations-skill (MIT), h3nryprod01/design-taste (MIT), iart-ai/motion-skills (MIT).
 - After Effects and Premiere craft in `after-effects-craft` and `product-video` draws on Adobe's documentation (Roto Brush, Advanced 3D, Essential Graphics, Lumetri) and common studio practice, written in our own words.
 - Craft sources for the `human-touch` skill (After Effects and Premiere practice, Walter Murch, School of Motion and others) are listed in `skills/human-touch/references/sources.md`.
 - The classic animation principles (Thomas and Johnston, *The Illusion of Life*) and Walter Murch's *In the Blink of an Eye*.

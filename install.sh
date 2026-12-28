@@ -9,6 +9,7 @@
 #   ./install.sh codex project    Codex, this repo        (./.agents/skills)
 #   ./install.sh --dest DIR       any other skills folder
 #   ./install.sh --with-vendor    also install the vendored third-party skills (their own licences)
+#   ./install.sh --blender        also install only the vendored Blender and 3D motion skills
 #   ./install.sh --list           show what would be installed, change nothing
 #
 # One line, without cloning:
@@ -16,16 +17,17 @@
 set -euo pipefail
 REPO="${MYTHMOTION_REPO:-miteshsawantnmims-netizen/mythmotion}"
 
-agent=claude; scope=personal; vendor=0; list=0; dest=""
+agent=claude; scope=personal; vendor=0; blender=0; list=0; dest=""
 while [ $# -gt 0 ]; do
   case "$1" in
     claude|cursor|codex) agent="$1";;
     project) scope=project;;
     personal) scope=personal;;
     --with-vendor) vendor=1;;
+    --blender) blender=1;;
     --list) list=1;;
     --dest) dest="$2"; shift;;
-    -h|--help) sed -n '2,15p' "$0"; exit 0;;
+    -h|--help) sed -n '2,16p' "$0"; exit 0;;
     *) echo "unknown option: $1" >&2; exit 2;;
   esac; shift
 done
@@ -59,8 +61,12 @@ install_one() {  # $1 = source skill folder, $2 = label
 
 [ "$list" = 1 ] || mkdir -p "$dest"
 for d in "$here"/skills/*/; do install_one "${d%/}" ""; done
-if [ "$vendor" = 1 ]; then
-  find "$here/vendor" -name SKILL.md | sort | while read -r f; do
+BLENDER_SETS="el4cteo-blender-skills lobzyjay-motion-design hash7777-blender-motion-graphics gokayfem-procedural-blender-nodes angrypenguinpng-blender-claymation charlie947-motion-graphics"
+from=()
+if [ "$vendor" = 1 ]; then from=("$here/vendor")
+elif [ "$blender" = 1 ]; then for s in $BLENDER_SETS; do from+=("$here/vendor/$s"); done; fi
+if [ "${#from[@]}" -gt 0 ]; then
+  find "${from[@]}" -name SKILL.md | sort | while read -r f; do
     d="$(dirname "$f")"; n="$(basename "$d")"
     if [ -d "$here/skills/$n" ]; then echo "skipped vendor $n (name taken by a mythmotion skill)"; continue; fi
     install_one "$d" "vendor "

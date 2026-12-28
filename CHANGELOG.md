@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0 (2026-12-28)
+
+- Blender: 27 open-source skills vendored with credits, from six repositories. They cover scenes, animation, lighting, rendering, geometry nodes, simulation, claymation, procedural nodes, 3D explainers, title sequences and 16 motion effects.
+- `./install.sh --blender` installs only this set on top of the main skills.
+- `motion-director` now sends 3D and Blender jobs to them.
+
 ## 1.5.0 (2026-12-14)
 
 - Style gallery grows to 27: shape burst, circle-wipe chain, squash-and-stretch drop, bar sweep and grid wave, all with strong expo and back easing.
